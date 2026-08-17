@@ -32,7 +32,7 @@ If you’re looking for collaborators, mentors, builders, or partners who care a
 - **YouTube:** [@AIBuildersGuild](https://www.youtube.com/@AIBuildersGuild)
 - **Skool:** [AI Builders Guild](https://www.skool.com/ai-builders-guild-9932)
 - **LinkedIn:** [jesus-rodriguez-34833a8](https://www.linkedin.com/in/jesus-rodriguez-34833a8)
-- **ORCID:** [0000-0005-4949-0332](https://orcid.org/0000-0005-4949-0332)
+- **ORCID:** [0009-0005-4949-0332](https://orcid.org/0009-0005-4949-0332)
 - **Email:** [rick@cyberrick.ai](mailto:rick@cyberrick.ai)
 
 Yonkers, NY
